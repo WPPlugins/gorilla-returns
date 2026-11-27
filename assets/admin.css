@@ -1,0 +1,271 @@
+/**
+ * Gorilla Returns (Lite) — admin styles.
+ */
+
+:root {
+    --grlite-ink:      #0f172a;
+    --grlite-muted:    #64748b;
+    --grlite-line:     #e2e8f0;
+    --grlite-soft:     #f8fafc;
+    --grlite-brand:    #2d5a4f;
+    --grlite-brand-dk: #1e4038;
+    --grlite-brand-lt: #d1e5dd;
+    --grlite-shadow:   0 1px 2px rgba(15,23,42,.04), 0 4px 16px rgba(15,23,42,.06);
+}
+
+.grlite-admin #wpbody-content .wrap > h1:first-of-type {
+    display: none;
+}
+
+.grlite-header {
+    background: #fff;
+    border: 1px solid var(--grlite-line);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin: 12px 20px 20px 2px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--grlite-shadow);
+}
+.grlite-header-logo {
+    width: 44px; height: 44px; border-radius: 10px;
+    background: var(--grlite-brand);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 20px;
+}
+.grlite-header-title { flex: 1; }
+.grlite-eyebrow {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: var(--grlite-muted);
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+.grlite-header-title h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--grlite-ink);
+}
+.grlite-header-actions {
+    display: flex;
+    gap: 8px;
+}
+.grlite-header-actions a {
+    color: var(--grlite-muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 7px 12px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.grlite-header-actions a:hover {
+    background: var(--grlite-soft);
+    color: var(--grlite-ink);
+}
+.grlite-header-actions a.is-primary {
+    background: var(--grlite-brand);
+    color: #fff;
+}
+
+.grlite-card {
+    background: #fff;
+    border: 1px solid var(--grlite-line);
+    border-radius: 14px;
+    padding: 24px;
+    margin: 0 20px 20px 2px;
+    box-shadow: var(--grlite-shadow);
+}
+
+.grlite-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+    margin: 0 20px 20px 2px;
+}
+.grlite-stat {
+    background: #fff;
+    border: 1px solid var(--grlite-line);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: var(--grlite-shadow);
+}
+.grlite-stat-label {
+    color: var(--grlite-muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.grlite-stat-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--grlite-ink);
+    line-height: 1;
+    letter-spacing: -.02em;
+}
+.grlite-stat-sub {
+    color: var(--grlite-muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+.grlite-stat.is-highlight {
+    background: linear-gradient(135deg, var(--grlite-brand) 0%, var(--grlite-brand-dk) 100%);
+    border-color: var(--grlite-brand-dk);
+}
+.grlite-stat.is-highlight .grlite-stat-label,
+.grlite-stat.is-highlight .grlite-stat-value,
+.grlite-stat.is-highlight .grlite-stat-sub { color: #fff; }
+
+.grlite-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--grlite-muted);
+}
+.grlite-empty .dashicons {
+    font-size: 48px;
+    width: 48px; height: 48px;
+    color: var(--grlite-brand-lt);
+    margin-bottom: 12px;
+}
+.grlite-empty h3 {
+    color: var(--grlite-ink);
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+/* Upsell panel */
+.grlite-upsell {
+    margin: 0 20px 20px 2px;
+    background: linear-gradient(135deg, #2d5a4f 0%, #1e4038 100%);
+    border-radius: 14px;
+    padding: 24px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--grlite-shadow);
+}
+.grlite-upsell-body { flex: 1; }
+.grlite-upsell h3 {
+    color: #fff;
+    margin: 0 0 6px;
+    font-size: 18px;
+    letter-spacing: -.01em;
+}
+.grlite-upsell p {
+    color: #d1e5dd;
+    margin: 0;
+    font-size: 14px;
+}
+.grlite-upsell ul {
+    color: #d1e5dd;
+    margin: 10px 0 0;
+    padding-left: 20px;
+    font-size: 13px;
+    columns: 2;
+    column-gap: 20px;
+}
+@media (max-width: 720px) {
+    .grlite-upsell { flex-direction: column; align-items: flex-start; }
+    .grlite-upsell ul { columns: 1; }
+}
+.grlite-upsell-btn {
+    display: inline-block;
+    padding: 11px 22px;
+    background: #fff;
+    color: var(--grlite-brand-dk);
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+.grlite-upsell-btn:hover {
+    background: #f1f5f9;
+    color: var(--grlite-brand-dk);
+}
+
+/* Setup wizard */
+body.grlite-wizard { background: linear-gradient(135deg, #f8fafc 0%, #d1e5dd 100%); }
+body.grlite-wizard #wpadminbar,
+body.grlite-wizard #adminmenumain { display: none !important; }
+body.grlite-wizard #wpcontent,
+body.grlite-wizard #wpbody,
+body.grlite-wizard #wpbody-content { margin: 0 !important; padding: 0 !important; }
+
+.grlite-wiz { max-width: 620px; margin: 40px auto; padding: 0 20px; }
+.grlite-wiz-brand { text-align: center; margin-bottom: 32px; }
+.grlite-wiz-brand-logo {
+    width: 56px; height: 56px;
+    border-radius: 14px;
+    background: var(--grlite-brand);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700; font-size: 24px;
+    margin-bottom: 12px;
+}
+.grlite-wiz-brand h1 { margin: 0; font-size: 24px; color: var(--grlite-ink); }
+.grlite-wiz-brand p { margin: 6px 0 0; color: var(--grlite-muted); font-size: 14px; }
+.grlite-wiz-progress { display: flex; gap: 6px; margin-bottom: 24px; padding: 0 8px; }
+.grlite-wiz-progress-step { flex: 1; height: 4px; background: var(--grlite-line); border-radius: 2px; }
+.grlite-wiz-progress-step.is-done { background: var(--grlite-brand); }
+.grlite-wiz-progress-step.is-current { background: linear-gradient(to right, var(--grlite-brand) 50%, var(--grlite-line) 50%); }
+
+.grlite-wiz-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 20px 40px rgba(15,23,42,.08);
+}
+.grlite-wiz-card h2 { margin: 0 0 8px; font-size: 24px; color: var(--grlite-ink); }
+.grlite-wiz-lede { color: var(--grlite-muted); font-size: 15px; line-height: 1.55; margin: 0 0 24px; }
+.grlite-wiz-field { margin-bottom: 18px; }
+.grlite-wiz-field label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 14px; }
+.grlite-wiz-field input, .grlite-wiz-field textarea, .grlite-wiz-field select {
+    width: 100%; padding: 10px 14px;
+    border: 1px solid var(--grlite-line); border-radius: 8px;
+    font-size: 14px;
+}
+.grlite-wiz-actions {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--grlite-line);
+}
+.grlite-wiz-btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 9px;
+    font-weight: 600; font-size: 14px;
+    text-decoration: none; border: 0; cursor: pointer;
+}
+.grlite-wiz-btn-primary { background: var(--grlite-brand); color: #fff; }
+.grlite-wiz-btn-skip { background: transparent; color: var(--grlite-muted); }
+
+/* ───────────────────────────────────────────────────────────────── */
+/* RMA status badges — rendered in the admin list and detail views  */
+/* Previously output as inline <style> blocks; moved here per        */
+/* wordpress.org review (enqueue instead of echoing inline styles).  */
+/* ───────────────────────────────────────────────────────────────── */
+.grlite-status {
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    display: inline-block;
+    background: #f0f0f1;
+    color: #1d2327;
+}
+.grlite-status-draft     { background: #f0f0f1; color: #1d2327; }
+.grlite-status-submitted { background: #fff7e6; color: #92400e; }
+.grlite-status-approved  { background: #e0f2fe; color: #0369a1; }
+.grlite-status-completed { background: #dcfce7; color: #166534; }
+.grlite-status-rejected,
+.grlite-status-cancelled { background: #fee2e2; color: #991b1b; }

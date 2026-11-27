@@ -1,0 +1,215 @@
+/**
+ * Gorilla Returns (Lite) — customer portal styles.
+ */
+
+.grlite-portal {
+    max-width: 680px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    color: #0f172a;
+    line-height: 1.5;
+}
+.grlite-portal-strip {
+    margin-bottom: 20px;
+}
+.grlite-portal-back {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 14px;
+}
+.grlite-portal-back span { opacity: .7; margin-left: 4px; }
+
+.grlite-portal-shell {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 36px 32px;
+    box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 10px 30px rgba(15,23,42,.05);
+}
+.grlite-portal h2 {
+    font-size: 28px;
+    letter-spacing: -0.015em;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+.grlite-portal-intro {
+    color: #64748b;
+    margin: 0 0 24px;
+    font-size: 15px;
+}
+
+.grlite-portal-form .grlite-portal-field {
+    display: block;
+    margin-bottom: 16px;
+}
+.grlite-portal-label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.grlite-portal input[type="text"],
+.grlite-portal input[type="email"],
+.grlite-portal input[type="number"],
+.grlite-portal select,
+.grlite-portal textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    background: #fff;
+}
+.grlite-portal input:focus,
+.grlite-portal select:focus,
+.grlite-portal textarea:focus {
+    border-color: #2d5a4f;
+    outline: 2px solid #d1e5dd;
+    outline-offset: 0;
+}
+
+.grlite-portal-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+}
+.grlite-portal-btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+.grlite-portal-btn-primary {
+    background: #2d5a4f;
+    color: #fff;
+}
+.grlite-portal-btn-primary:hover { background: #1e4038; color: #fff; }
+.grlite-portal-btn-link {
+    background: transparent;
+    color: #64748b;
+    padding: 11px 8px;
+}
+
+.grlite-portal-alert {
+    padding: 14px 16px;
+    margin: 0 0 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.grlite-portal-alert-error {
+    background: #fee2e2;
+    border: 1px solid #fca5a5;
+    color: #7f1d1d;
+}
+
+.grlite-portal-item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+.grlite-portal-item-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+.grlite-portal-item-list li:last-child { border-bottom: 0; }
+.grlite-portal-item-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    cursor: pointer;
+}
+.grlite-portal-item-list img {
+    width: 70px; height: 70px; border-radius: 8px; object-fit: cover; flex-shrink: 0;
+}
+.grlite-portal-item-list input[type="checkbox"] {
+    margin-top: 6px;
+    width: 18px; height: 18px;
+}
+.grlite-portal-item-name {
+    flex: 1;
+    font-size: 15px;
+}
+.grlite-portal-item-price {
+    color: #64748b;
+    font-size: 14px;
+}
+.grlite-portal-tag {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 2px 8px;
+    border-radius: 8px;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+.grlite-portal-reason-block {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 0 0 14px;
+}
+.grlite-portal-reason-block legend {
+    padding: 0 6px;
+    font-size: 14px;
+}
+
+.grlite-portal-confirmation { text-align: center; }
+.grlite-portal-confirm-check {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: #dcfce7;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+}
+.grlite-portal-confirm-check .dashicons {
+    font-size: 36px;
+    width: 36px; height: 36px;
+    color: #16a34a;
+}
+.grlite-portal-card {
+    text-align: left;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 16px;
+}
+.grlite-portal-card h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+.grlite-portal-token {
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 18px;
+    padding: 6px 12px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+}
+
+.grlite-portal-footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 20px;
+}
+.grlite-portal-footer a { color: #475569; }
